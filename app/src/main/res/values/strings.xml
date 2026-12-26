@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Hriday Calculator Pro</string>
+    <string name="app_tagline">Powered by Hriday Studio</string>
+    <string name="widget_description">Quick launch calculator and view your last calculation</string>
+    <string name="widget_title">Hriday Calc</string>
+    <string name="widget_default_expr">Ready to calculate</string>
+    <string name="widget_default_result">0</string>
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+</resources>

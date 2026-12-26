@@ -1,0 +1,6 @@
+{
+  "name": "Hriday Calculator Pro",
+  "description": "Offline-first scientific and 170+ tool calculator suite with Bangladesh land, gold, and BDT utilities, bilingual English and Bengali UI, Room history, DataStore preferences, PDF/TXT export, and AdMob integration by Hriday Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
